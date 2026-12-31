@@ -48,7 +48,7 @@
     <properties>
         <exam.version>4.13.1</exam.version>
         <sling.java.version>8</sling.java.version>
-        <jackrabbit.version>2.16.0</jackrabbit.version>
+        <jackrabbit.version>2.22.2</jackrabbit.version>
         <project.build.outputTimestamp>1747320582</project.build.outputTimestamp>
     </properties>
 
